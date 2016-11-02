@@ -1,4 +1,4 @@
-## 5분만에 React simple todo app 만들기 
+## 12분만에 React simple todo app 만들기 
 1. Creating an app
 2. Components
 3. Collections
