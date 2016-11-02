@@ -2,12 +2,9 @@
 <project version="4">
   <component name="ChangeListManager">
     <list default="true" id="7fbf07f0-33e3-4e01-872c-284ba12b64e0" name="Default" comment="">
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/1.Creating-an-app.md" afterPath="$PROJECT_DIR$/1.Creating-an-app.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/2.Components.md" afterPath="$PROJECT_DIR$/2.Components.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/3.Collections.md" afterPath="$PROJECT_DIR$/3.Collections.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/4.Forms-and-events.md" afterPath="$PROJECT_DIR$/4.Forms-and-events.md" />
-      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/5.Update-and-remove.md" afterPath="$PROJECT_DIR$/5.Update-and-remove.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/.idea/workspace.xml" afterPath="$PROJECT_DIR$/.idea/workspace.xml" />
       <change type="MODIFICATION" beforePath="$PROJECT_DIR$/7.Temporary-UI-state.md" afterPath="$PROJECT_DIR$/7.Temporary-UI-state.md" />
+      <change type="MODIFICATION" beforePath="$PROJECT_DIR$/8.Adding-user-accounts.md" afterPath="$PROJECT_DIR$/8.Adding-user-accounts.md" />
     </list>
     <ignored path="std-r.wiki.iws" />
     <ignored path=".idea/workspace.xml" />
@@ -28,12 +25,12 @@
     <window id="1">
       <content type="file-editors">
         <state>
-          <leaf>
+          <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
             <file leaf-file-name="2.Components.md" pinned="false" current-in-tab="false">
               <entry file="file://$PROJECT_DIR$/2.Components.md">
                 <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
                   <state split_layout="SPLIT">
-                    <first_editor relative-caret-position="370">
+                    <first_editor relative-caret-position="1935">
                       <caret line="129" column="19" selection-start-line="129" selection-start-column="19" selection-end-line="129" selection-end-column="19" />
                       <folding>
                         <marker date="1478056505000" expanded="true" signature="155:190" ph="..." />
@@ -95,9 +92,33 @@
               <entry file="file://$PROJECT_DIR$/8.Adding-user-accounts.md">
                 <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
                   <state split_layout="SPLIT">
-                    <first_editor relative-caret-position="0">
-                      <caret line="0" column="58" selection-start-line="0" selection-start-column="58" selection-end-line="0" selection-end-column="58" />
-                      <folding />
+                    <first_editor relative-caret-position="-1760">
+                      <caret line="35" column="0" selection-start-line="35" selection-start-column="0" selection-end-line="35" selection-end-column="0" />
+                      <folding>
+                        <marker date="1478062543000" expanded="true" signature="3049:3168" ph="..." />
+                        <marker date="1478062543000" expanded="true" signature="3202:3385" ph="..." />
+                        <marker date="1478062543000" expanded="true" signature="3447:4641" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="3472:3957" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="3641:3855" ph="{&quot;text&quot;: text...}" />
+                        <marker date="1478062543000" expanded="true" signature="3975:4074" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="4087:4639" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="4217:4237" ph="/*...*/" />
+                        <marker date="1478062543000" expanded="true" signature="4252:4555" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="4660:4762" ph="{&quot;tasks&quot;: PropTypes.array.isRequired...}" />
+                        <marker date="1478062543000" expanded="true" signature="4802:4949" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="4813:4949" ph="{...}" />
+                        <marker date="1478062543000" expanded="false" signature="5011:5093" ph="..." />
+                        <marker date="1478062543000" expanded="true" signature="5180:6113" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5201:5366" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5289:5360" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5303:5354" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5387:5431" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5444:6111" ph="{...}" />
+                        <marker date="1478062543000" expanded="true" signature="5450:5551" ph="//..." />
+                        <marker date="1478062543000" expanded="true" signature="5923:5961" ph="/*...*/" />
+                        <marker date="1478062543000" expanded="true" signature="6132:6263" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+                        <marker date="1478062543000" expanded="true" signature="6136:6225" ph="//..." />
+                      </folding>
                     </first_editor>
                     <second_editor />
                   </state>
@@ -135,7 +156,7 @@
     <favorites_list name="std-r.wiki" />
   </component>
   <component name="FileEditorManager">
-    <leaf>
+    <leaf SIDE_TABS_SIZE_LIMIT_KEY="300">
       <file leaf-file-name="1.Creating-an-app.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
@@ -162,12 +183,12 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="5.Update-and-remove.md" pinned="false" current-in-tab="false">
+      <file leaf-file-name="5.Update-and-remove.md" pinned="false" current-in-tab="true">
         <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="60">
-                <caret line="4" column="0" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
+              <first_editor relative-caret-position="525">
+                <caret line="35" column="24" selection-start-line="35" selection-start-column="24" selection-end-line="35" selection-end-column="24" />
                 <folding>
                   <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
                   <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
@@ -185,13 +206,37 @@
           </provider>
         </entry>
       </file>
-      <file leaf-file-name="7.Temporary-UI-state.md" pinned="false" current-in-tab="true">
+      <file leaf-file-name="7.Temporary-UI-state.md" pinned="false" current-in-tab="false">
         <entry file="file://$PROJECT_DIR$/7.Temporary-UI-state.md">
           <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
             <state split_layout="SPLIT">
-              <first_editor relative-caret-position="210">
-                <caret line="14" column="0" selection-start-line="14" selection-start-column="0" selection-end-line="14" selection-end-column="0" />
-                <folding />
+              <first_editor relative-caret-position="45">
+                <caret line="3" column="4" selection-start-line="3" selection-start-column="4" selection-end-line="3" selection-end-column="4" />
+                <folding>
+                  <marker date="1478062609000" expanded="false" signature="3095:3214" ph="..." />
+                  <marker date="1478062609000" expanded="false" signature="3248:3431" ph="..." />
+                  <marker date="1478062609000" expanded="true" signature="3493:4741" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="3518:4003" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="3687:3901" ph="{&quot;text&quot;: text...}" />
+                  <marker date="1478062609000" expanded="true" signature="4021:4120" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="4133:4739" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="4263:4283" ph="/*...*/" />
+                  <marker date="1478062609000" expanded="true" signature="4298:4637" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="4760:4862" ph="{&quot;tasks&quot;: PropTypes.array.isRequired...}" />
+                  <marker date="1478062609000" expanded="true" signature="4902:5049" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="4913:5049" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5112:5194" ph="..." />
+                  <marker date="1478062609000" expanded="true" signature="5281:6214" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5302:5467" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5390:5461" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5404:5455" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5488:5532" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5545:6212" ph="{...}" />
+                  <marker date="1478062609000" expanded="true" signature="5551:5652" ph="//..." />
+                  <marker date="1478062609000" expanded="true" signature="6024:6062" ph="/*...*/" />
+                  <marker date="1478062609000" expanded="true" signature="6233:6364" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+                  <marker date="1478062609000" expanded="true" signature="6237:6326" ph="//..." />
+                </folding>
               </first_editor>
               <second_editor />
             </state>
@@ -252,7 +297,6 @@
       <foldersAlwaysOnTop value="true" />
     </navigator>
     <panes>
-      <pane id="Scratches" />
       <pane id="ProjectPane">
         <subPane>
           <PATH>
@@ -273,6 +317,7 @@
           </PATH>
         </subPane>
       </pane>
+      <pane id="Scratches" />
       <pane id="Scope" />
     </panes>
   </component>
@@ -289,6 +334,9 @@
   <component name="ShelveChangesManager" show_recycled="false">
     <option name="remove_strategy" value="false" />
   </component>
+  <component name="SvnConfiguration">
+    <configuration />
+  </component>
   <component name="TaskManager">
     <task active="true" id="Default" summary="Default task">
       <changelist id="7fbf07f0-33e3-4e01-872c-284ba12b64e0" name="Default" comment="" />
@@ -296,31 +344,34 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1478056037998</updated>
-      <workItem from="1478056039709" duration="636000" />
+      <workItem from="1478056039709" duration="790000" />
+      <workItem from="1478057941728" duration="708000" />
+      <workItem from="1478060139143" duration="398000" />
+      <workItem from="1478062071968" duration="676000" />
     </task>
     <servers />
   </component>
   <component name="TimeTrackingManager">
-    <option name="totallyTimeSpent" value="636000" />
+    <option name="totallyTimeSpent" value="2572000" />
   </component>
   <component name="ToolWindowManager">
     <frame x="0" y="23" width="1200" height="1897" extended-state="6" />
     <editor active="true" />
     <layout>
-      <window_info id="Project" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.21416667" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
+      <window_info id="Project" active="true" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="true" show_stripe_button="true" weight="0.11083333" sideWeight="0.5" order="0" side_tool="false" content_ui="combo" />
       <window_info id="TODO" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="6" side_tool="false" content_ui="tabs" />
-      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="-1" side_tool="true" content_ui="tabs" />
-      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
-      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="-1" side_tool="false" content_ui="tabs" />
+      <window_info id="Event Log" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="true" content_ui="tabs" />
+      <window_info id="Version Control" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
       <window_info id="Structure" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
-      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="-1" side_tool="false" content_ui="tabs" />
-      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="-1" side_tool="true" content_ui="tabs" />
+      <window_info id="Terminal" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="7" side_tool="false" content_ui="tabs" />
+      <window_info id="Favorites" active="false" anchor="left" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="true" content_ui="tabs" />
       <window_info id="Cvs" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="4" side_tool="false" content_ui="tabs" />
-      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
       <window_info id="Message" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
       <window_info id="Commander" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="0" side_tool="false" content_ui="tabs" />
       <window_info id="Inspection" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="5" side_tool="false" content_ui="tabs" />
       <window_info id="Run" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="2" side_tool="false" content_ui="tabs" />
+      <window_info id="Hierarchy" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="2" side_tool="false" content_ui="combo" />
+      <window_info id="Find" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.33" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Ant Build" active="false" anchor="right" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.25" sideWeight="0.5" order="1" side_tool="false" content_ui="tabs" />
       <window_info id="Debug" active="false" anchor="bottom" auto_hide="false" internal_type="DOCKED" type="DOCKED" visible="false" show_stripe_button="true" weight="0.4" sideWeight="0.5" order="3" side_tool="false" content_ui="tabs" />
     </layout>
@@ -341,10 +392,161 @@
     <watches-manager />
   </component>
   <component name="editorHistoryManager">
+    <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/4.Forms-and-events.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="840">
+            <caret line="56" column="0" selection-start-line="56" selection-start-column="0" selection-end-line="56" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="60">
+            <caret line="4" column="0" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
+            <folding>
+              <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
+              <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="308:481" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="417:475" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="502:546" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="559:1157" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="565:674" ph="//..." />
+              <marker date="1478056505000" expanded="true" signature="1178:1338" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478056505000" expanded="true" signature="1182:1299" ph="//..." />
+            </folding>
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/4.Forms-and-events.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="840">
+            <caret line="56" column="0" selection-start-line="56" selection-start-column="0" selection-end-line="56" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="60">
+            <caret line="4" column="0" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
+            <folding>
+              <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
+              <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="308:481" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="417:475" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="502:546" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="559:1157" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="565:674" ph="//..." />
+              <marker date="1478056505000" expanded="true" signature="1178:1338" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478056505000" expanded="true" signature="1182:1299" ph="//..." />
+            </folding>
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="0">
+            <caret line="0" column="0" selection-start-line="0" selection-start-column="0" selection-end-line="0" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/4.Forms-and-events.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="840">
+            <caret line="56" column="0" selection-start-line="56" selection-start-column="0" selection-end-line="56" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="60">
+            <caret line="4" column="0" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
+            <folding>
+              <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
+              <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="308:481" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="417:475" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="502:546" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="559:1157" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="565:674" ph="//..." />
+              <marker date="1478056505000" expanded="true" signature="1178:1338" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478056505000" expanded="true" signature="1182:1299" ph="//..." />
+            </folding>
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/4.Forms-and-events.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="840">
+            <caret line="56" column="0" selection-start-line="56" selection-start-column="0" selection-end-line="56" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
+    <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
+      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
+        <state split_layout="SPLIT">
+          <first_editor relative-caret-position="255">
+            <caret line="17" column="0" selection-start-line="17" selection-start-column="0" selection-end-line="17" selection-end-column="0" />
+            <folding />
+          </first_editor>
+          <second_editor />
+        </state>
+      </provider>
+    </entry>
     <entry file="file://$PROJECT_DIR$/2.Components.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="370">
+          <first_editor relative-caret-position="1935">
             <caret line="129" column="19" selection-start-line="129" selection-start-column="19" selection-end-line="129" selection-end-column="19" />
             <folding>
               <marker date="1478056505000" expanded="true" signature="155:190" ph="..." />
@@ -388,38 +590,6 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/4.Forms-and-events.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="840">
-            <caret line="56" column="0" selection-start-line="56" selection-start-column="0" selection-end-line="56" selection-end-column="0" />
-            <folding />
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
-    <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
-      <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
-        <state split_layout="SPLIT">
-          <first_editor relative-caret-position="60">
-            <caret line="4" column="0" selection-start-line="4" selection-start-column="0" selection-end-line="4" selection-end-column="0" />
-            <folding>
-              <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
-              <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
-              <marker date="1478056505000" expanded="true" signature="308:481" ph="{...}" />
-              <marker date="1478056505000" expanded="true" signature="417:475" ph="{...}" />
-              <marker date="1478056505000" expanded="true" signature="502:546" ph="{...}" />
-              <marker date="1478056505000" expanded="true" signature="559:1157" ph="{...}" />
-              <marker date="1478056505000" expanded="true" signature="565:674" ph="//..." />
-              <marker date="1478056505000" expanded="true" signature="1178:1338" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
-              <marker date="1478056505000" expanded="true" signature="1182:1299" ph="//..." />
-            </folding>
-          </first_editor>
-          <second_editor />
-        </state>
-      </provider>
-    </entry>
     <entry file="file://$PROJECT_DIR$/6.Running-on-mobile.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
@@ -450,12 +620,36 @@
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/1.Creating-an-app.md">
+    <entry file="file://$PROJECT_DIR$/7.Temporary-UI-state.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="255">
-            <caret line="17" column="0" selection-start-line="17" selection-start-column="0" selection-end-line="17" selection-end-column="0" />
-            <folding />
+          <first_editor relative-caret-position="45">
+            <caret line="3" column="4" selection-start-line="3" selection-start-column="4" selection-end-line="3" selection-end-column="4" />
+            <folding>
+              <marker date="1478062609000" expanded="false" signature="3095:3214" ph="..." />
+              <marker date="1478062609000" expanded="false" signature="3248:3431" ph="..." />
+              <marker date="1478062609000" expanded="true" signature="3493:4741" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="3518:4003" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="3687:3901" ph="{&quot;text&quot;: text...}" />
+              <marker date="1478062609000" expanded="true" signature="4021:4120" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="4133:4739" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="4263:4283" ph="/*...*/" />
+              <marker date="1478062609000" expanded="true" signature="4298:4637" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="4760:4862" ph="{&quot;tasks&quot;: PropTypes.array.isRequired...}" />
+              <marker date="1478062609000" expanded="true" signature="4902:5049" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="4913:5049" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5112:5194" ph="..." />
+              <marker date="1478062609000" expanded="true" signature="5281:6214" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5302:5467" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5390:5461" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5404:5455" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5488:5532" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5545:6212" ph="{...}" />
+              <marker date="1478062609000" expanded="true" signature="5551:5652" ph="//..." />
+              <marker date="1478062609000" expanded="true" signature="6024:6062" ph="/*...*/" />
+              <marker date="1478062609000" expanded="true" signature="6233:6364" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478062609000" expanded="true" signature="6237:6326" ph="//..." />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
@@ -464,20 +658,54 @@
     <entry file="file://$PROJECT_DIR$/8.Adding-user-accounts.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="0">
-            <caret line="0" column="58" selection-start-line="0" selection-start-column="58" selection-end-line="0" selection-end-column="58" />
-            <folding />
+          <first_editor relative-caret-position="-1760">
+            <caret line="35" column="0" selection-start-line="35" selection-start-column="0" selection-end-line="35" selection-end-column="0" />
+            <folding>
+              <marker date="1478062543000" expanded="true" signature="3049:3168" ph="..." />
+              <marker date="1478062543000" expanded="true" signature="3202:3385" ph="..." />
+              <marker date="1478062543000" expanded="true" signature="3447:4641" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="3472:3957" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="3641:3855" ph="{&quot;text&quot;: text...}" />
+              <marker date="1478062543000" expanded="true" signature="3975:4074" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="4087:4639" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="4217:4237" ph="/*...*/" />
+              <marker date="1478062543000" expanded="true" signature="4252:4555" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="4660:4762" ph="{&quot;tasks&quot;: PropTypes.array.isRequired...}" />
+              <marker date="1478062543000" expanded="true" signature="4802:4949" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="4813:4949" ph="{...}" />
+              <marker date="1478062543000" expanded="false" signature="5011:5093" ph="..." />
+              <marker date="1478062543000" expanded="true" signature="5180:6113" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5201:5366" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5289:5360" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5303:5354" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5387:5431" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5444:6111" ph="{...}" />
+              <marker date="1478062543000" expanded="true" signature="5450:5551" ph="//..." />
+              <marker date="1478062543000" expanded="true" signature="5923:5961" ph="/*...*/" />
+              <marker date="1478062543000" expanded="true" signature="6132:6263" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478062543000" expanded="true" signature="6136:6225" ph="//..." />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
       </provider>
     </entry>
-    <entry file="file://$PROJECT_DIR$/7.Temporary-UI-state.md">
+    <entry file="file://$PROJECT_DIR$/5.Update-and-remove.md">
       <provider selected="true" editor-type-id="split-provider[text-editor;markdown-preview-editor]">
         <state split_layout="SPLIT">
-          <first_editor relative-caret-position="210">
-            <caret line="14" column="0" selection-start-line="14" selection-start-column="0" selection-end-line="14" selection-end-column="0" />
-            <folding />
+          <first_editor relative-caret-position="525">
+            <caret line="35" column="24" selection-start-line="35" selection-start-column="24" selection-end-line="35" selection-end-column="24" />
+            <folding>
+              <marker date="1478056505000" expanded="true" signature="105:192" ph="..." />
+              <marker date="1478056505000" expanded="true" signature="288:1159" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="308:481" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="417:475" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="502:546" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="559:1157" ph="{...}" />
+              <marker date="1478056505000" expanded="true" signature="565:674" ph="//..." />
+              <marker date="1478056505000" expanded="true" signature="1178:1338" ph="{&quot;task&quot;: PropTypes.object.isRequired...}" />
+              <marker date="1478056505000" expanded="true" signature="1182:1299" ph="//..." />
+            </folding>
           </first_editor>
           <second_editor />
         </state>
